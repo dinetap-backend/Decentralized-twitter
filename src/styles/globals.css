@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-gray-950 via-gray-900 to-gray-950 text-gray-200 min-h-screen;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-700 rounded-full hover:bg-gray-600;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-gray-900/80 backdrop-blur-xl border border-gray-800 rounded-2xl 
+           shadow-2xl shadow-black/50 transition-all duration-300
+           hover:border-gray-700 hover:bg-gray-900/90;
+  }
+
+  .btn-primary {
+    @apply bg-gray-800 text-gray-200 font-semibold py-2.5 px-6 rounded-xl
+           border border-gray-700 transition-all duration-300
+           hover:bg-gray-700 hover:border-gray-600 hover:shadow-lg hover:shadow-black/30
+           active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed
+           disabled:hover:scale-100;
+  }
+
+  .btn-outline {
+    @apply bg-transparent border-2 border-gray-700 text-gray-300 
+           font-semibold py-2.5 px-6 rounded-xl transition-all duration-300
+           hover:bg-gray-800 hover:border-gray-600 hover:text-gray-200
+           active:scale-95;
+  }
+
+  .input-field {
+    @apply w-full bg-gray-900/50 border border-gray-800 rounded-xl px-4 py-3.5
+           text-gray-200 placeholder-gray-500
+           focus:outline-none focus:border-gray-600 focus:ring-2 focus:ring-gray-700/50
+           transition-all duration-300;
+  }
+
+  .tweet-card {
+    @apply glass-card p-6 hover:scale-[1.02] cursor-pointer;
+  }
+
+  .badge {
+    @apply px-3 py-1 rounded-full text-xs font-medium;
+  }
+
+  .badge-gray {
+    @apply bg-gray-800 text-gray-300 border border-gray-700;
+  }
+
+  .divider {
+    @apply w-full h-px bg-gradient-to-r from-transparent via-gray-800 to-transparent my-6;
+  }
+
+  .spinner {
+    @apply w-8 h-8 border-4 border-gray-700 border-t-gray-400 rounded-full animate-spin;
+  }
+
+  .avatar {
+    @apply w-12 h-12 rounded-full bg-gradient-to-br from-gray-700 to-gray-900 
+           flex items-center justify-center text-gray-300 font-bold border border-gray-700;
+  }
+
+  .avatar-large {
+    @apply w-20 h-20 rounded-full bg-gradient-to-br from-gray-700 to-gray-900 
+           flex items-center justify-center text-gray-300 text-2xl font-bold border-2 border-gray-700;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
